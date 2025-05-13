@@ -1,9 +1,14 @@
 package com.helloworld.quickstart.dto;
 
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
 public class ItemDto {
     private String id;
     private String name;
-
+/*
     public String getName() {
         return name;
     }
@@ -18,5 +23,5 @@ public class ItemDto {
 
     public void setId(String id) {
         this.id = id;
-    }
+    }*/
 }
